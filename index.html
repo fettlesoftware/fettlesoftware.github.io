@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fettle Extensions — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+    color: #1a1a1a; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #141414; } a { color: #6ea8fe; } th { background:#222 !important; } td,th{border-color:#333 !important;} }
+  h1 { font-size: 1.9rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid #e2e2e2; padding-bottom: .3rem; }
+  .updated { color: #777; font-size: .9rem; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { border: 1px solid #ddd; padding: .5rem .65rem; text-align: left; }
+  th { background: #f5f5f5; }
+  code { background: rgba(127,127,127,.18); padding: .1rem .35rem; border-radius: 4px; font-size: .9em; }
+  footer { margin-top: 3rem; color: #888; font-size: .85rem; }
+</style>
+</head>
+<body>
+<h1>Fettle Extensions — Privacy Policy</h1>
+<p class="updated">Last updated: 2026-06-14</p>
+
+<p>This single policy covers every extension published by <strong>Fettle</strong>.
+It is hosted here and the same URL is used in each extension's "Privacy policy"
+field in the Chrome Web Store.</p>
+
+<h2>Summary</h2>
+<p>Fettle extensions are <strong>local-first</strong>. We do <strong>not</strong> operate any servers,
+we do <strong>not</strong> collect, store, sell or transmit your personal data, and we do
+<strong>not</strong> use analytics, tracking, or advertising of any kind.</p>
+
+<h2>What is stored, and where</h2>
+<p>Any settings or content you create (saved prompts, workspaces, target prices,
+custom rules, API keys) are stored <strong>only on your device</strong> using the browser's
+local <code>chrome.storage</code>. This data never leaves your computer and is never sent
+to us. Uninstalling the extension removes it.</p>
+
+<h2>Third-party requests (only where a feature needs public data)</h2>
+<p>Some extensions fetch <strong>public information</strong> directly from third-party APIs,
+from your browser, solely to provide their feature. These requests contain only
+what the feature needs (a search term, a package/repo name, a video ID, etc.):</p>
+<table>
+  <thead><tr><th>Extension</th><th>Service contacted</th><th>What is sent</th></tr></thead>
+  <tbody>
+    <tr><td>CC0 Game Asset Finder</td><td>Poly Haven, ambientCG</td><td>your search term</td></tr>
+    <tr><td>Steam Page Analyzer</td><td>SteamSpy</td><td>the Steam app ID on the page</td></tr>
+    <tr><td>Package Risk Badge</td><td>npm registry, PyPI</td><td>the package name on the page</td></tr>
+    <tr><td>GitHub Repo Health</td><td>GitHub API</td><td>the repo owner/name on the page</td></tr>
+    <tr><td>YouTube Thumbnail Grabber</td><td>i.ytimg.com (image CDN)</td><td>the video ID</td></tr>
+  </tbody>
+</table>
+<p>These services have their own privacy policies, which govern those requests.</p>
+
+<h2>Bring-your-own-key (BYOK) extensions</h2>
+<p><strong>GitHub PR Summarizer</strong> sends the pull-request diff <strong>directly from your browser
+to the AI provider you configure</strong> (e.g. Anthropic), authenticated with <strong>your own
+API key</strong>. Your key is stored locally and is sent only to that provider. We never
+receive your key, your prompts, or the responses.</p>
+
+<h2>Extensions that read page content locally</h2>
+<p>Some extensions read the content of the page you're on (e.g. the text in your
+ChatGPT/Claude composer for the token counter, or JSON on the page for the
+prettifier). This processing happens <strong>entirely in your browser</strong> and the content
+is <strong>never transmitted anywhere</strong>.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><code>storage</code> — save your settings/content locally.</li>
+  <li><code>tabs</code> — read the current tab's URL/title for the feature you invoked.</li>
+  <li><code>alarms</code> — run a periodic local snapshot timer (Tab Session Auto-Saver).</li>
+  <li><code>clipboardWrite</code> — copy generated text when you click Copy.</li>
+  <li>Host permissions — make the public-data requests listed above.</li>
+</ul>
+
+<h2>Children</h2>
+<p>These extensions are general-purpose tools and are not directed at children.</p>
+
+<h2>Changes</h2>
+<p>Material changes will be reflected here with a new "Last updated" date.</p>
+
+<h2>Contact</h2>
+<p>Questions: <strong>fettlesoftware@gmail.com</strong></p>
+
+<footer>© 2026 Fettle. Local-first browser tools.</footer>
+</body>
+</html>
